@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Gustavo — Portfólio | Sobre mim</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Link de acessibilidade -->
+  <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
+
+  <!-- Cabeçalho com wrapper .header-inner -->
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="logo" href="index.html">Gustavo Senra Gonçalves (aratakali)</a>
+      <nav aria-label="Navegação principal">
+        <ul class="menu">
+          <li><a aria-current="page" href="index.html">Sobre mim</a></li>
+          <li><a href="formacao.html">Formação</a></li>
+          <li><a href="portfolio.html">Portfólio</a></li>
+          <li><a href="contato.html">Contato</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- id="conteudo" no main -->
+  <main id="conteudo" class="container">
+    <!-- Hero com grid e avatar -->
+    <section class="hero">
+      <div class="hero-grid">
+        <!-- Foto de Perfil -->
+        <img class="avatar" src="img/20241014_174459.jpg" alt="Foto de perfil de Gustavo" />
+        <div>
+          <h1>Sobre mim</h1>
+          <p>
+            Sou profissional de <strong>Segurança Cibernética</strong> com foco em testes de intrusão e engenharia segura.
+            Atualmente curso <strong>Engenharia de Software</strong>. Neste site você encontra minha formação,
+            alguns projetos e um canal para contato.
+          </p>
+          <div class="cta-row">
+            <a class="btn" href="portfolio.html">Ver Portfólio</a>
+            <a class="btn btn-outline" href="contato.html">Falar comigo</a>
+            <!-- CV -->
+            <a class="btn btn-ghost" href="docs/Curriculo_Gustavo_Senra_Goncalves_PT.pdf" download>Baixar CV (PDF)</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Sobre mim -->
+    <section class="cards" aria-label="Destaques">
+      <article class="card">
+        <img class="card-img" src="img/cards/pentest.jpg" alt="Ilustração de segurança ofensiva e análise" />
+        <h2>Red Team & Pentest</h2>
+        <p>Realizo engajamentos táticos, emulação de adversário e melhoria de detecção em redes corporativas.</p>
+      </article>
+      <article class="card">
+        <img class="card-img" src="img/cards/dev.jpg" alt="Código em editor com destaque de sintaxe" />
+        <h2>Desenvolvimento</h2>
+        <p>Procuro sempre manter e documentar boas práticas, realizar testes e produzir documentação clara — sempre com foco em segurança.</p>
+      </article>
+      <article class="card">
+        <img class="card-img" src="img/cards/script.jpg" alt="Tela com repositórios e projetos abertos" />
+        <h2>Projetos Abertos</h2>
+        <p>Scripts, PoCs e estudos.</p>
+      </article>
+    </section>
+
+    <!-- Hobbies -->
+    <h2 style="margin-top:28px;">Interesses</h2>
+    <section class="cards" aria-label="Interesses">
+      <article class="card">
+        <img class="card-img" src="img/cards/star wars.jpg" alt="Cenário espacial com sabres de luz" />
+        <h2>Star Wars</h2>
+        <p>
+          Saga que me acompanha desde cedo. Gosto de discutir estratégia galáctica, as escolhas morais de Jedi e Sith
+          e o design de naves e mundos. Volto sempre à trilogia clássica e às séries mais recentes.
+        </p>
+      </article>
+
+      <article class="card">
+        <img class="card-img" src="img/cards/tecnologia.jpg" alt="Gadgets e componentes tecnológicos" />
+        <h2>Tecnologia</h2>
+        <p>
+          Curioso por ferramentas que simplificam a vida: automação, segurança aplicada e boas práticas de engenharia.
+          Gosto de transformar ideias em soluções simples, documentadas e testáveis.
+        </p>
+      </article>
+
+      <article class="card">
+        <img class="card-img" src="img/cards/nfl.jpg" alt="Bola de futebol americano em campo" />
+        <h2>Futebol americano</h2>
+        <p>
+          Acompanho a NFL com foco tático: leitura de defesas, gestão do relógio e construção de playbooks.
+          Costumo rever highlights e usar métricas para entender decisões em campo.
+        </p>
+      </article>
+
+      <article class="card">
+        <img class="card-img" src="img/cards/viagem.jpg" alt="Mapa e câmera de viagem sobre a mesa" />
+        <h2>Viagens</h2>
+        <p>
+          Viajar me tira da bolha. Prefiro roteiros que misturam história, natureza e cafés locais,
+          planejando leve e priorizando experiências que rendem boas histórias.
+        </p>
+      </article>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>&copy; <span id="ano">2025</span> Gustavo — Portfólio Pessoal</p>
+    <ul class="social">
+      <li><a href="https://www.linkedin.com/in/gustavo-senra" target="_blank" rel="noopener">LinkedIn</a></li></ul>
+      <p>senra.gustavo@gmail.com </p>
+    </ul>
+  </footer>
+</body>
+</html>
